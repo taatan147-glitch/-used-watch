@@ -420,8 +420,8 @@
     "ts": 1787198128880
   },
   "mercari:ROGGYKEI:m23478772871": {
-    "price": 1400,
-    "ts": 1778331612222
+    "price": 1300,
+    "ts": 1795939561692
   },
   "mercari:ROGGYKEI:m74681142566": {
     "price": 2500,
@@ -1419,9 +1419,9 @@
     "ts": 1774624937930
   },
   "mercari:HORISAKI:m11342178816": {
-    "price": 75000,
+    "price": 70000,
     "lastNotifiedPrice": 56000,
-    "ts": 1795888833708
+    "ts": 1795940592316
   },
   "mercari:HORISAKI:m82720403476": {
     "price": 427,
@@ -1665,9 +1665,9 @@
     "ts": 1774625041442
   },
   "2ndstreet:GUIDI:2338172825212": {
-    "price": 76890,
-    "lastNotifiedPrice": 76890,
-    "ts": 1785935025069
+    "price": 65890,
+    "lastNotifiedPrice": 65890,
+    "ts": 1795938535547
   },
   "2ndstreet:GUIDI:2332832119376": {
     "price": 49390,
@@ -2429,17 +2429,17 @@
     "ts": 1786168507760
   },
   "mercari:art comes first:m28844727865": {
-    "price": 6200,
-    "ts": 1792762686299
+    "price": 6100,
+    "ts": 1795938084307
   },
   "mercari:art comes first:m11335303264": {
     "price": 9200,
     "ts": 1794731540105
   },
   "mercari:art comes first:m73393086574": {
-    "price": 4200,
+    "price": 3990,
     "lastNotifiedPrice": 3280,
-    "ts": 1795327712349
+    "ts": 1795938086509
   },
   "mercari:art comes first:m56410979095": {
     "price": 3600,
@@ -3230,9 +3230,9 @@
     "ts": 1774625783731
   },
   "trefac:final home:3090058333639374": {
-    "price": 11000,
-    "lastNotifiedPrice": 11000,
-    "ts": 1789560456685
+    "price": 9900,
+    "lastNotifiedPrice": 9900,
+    "ts": 1795940174790
   },
   "mercari:ansnam:m27154784178": {
     "price": 26,
@@ -3569,9 +3569,9 @@
     "ts": 1792839943889
   },
   "mercari:individual sentiments:m72241723599": {
-    "price": 28000,
+    "price": 27900,
     "lastNotifiedPrice": 24600,
-    "ts": 1795835050195
+    "ts": 1795938841486
   },
   "mercari:individual sentiments:m49702971774": {
     "price": 357,
@@ -6762,8 +6762,8 @@
     "ts": 1774627449691
   },
   "mercari:thom krom:m92983654288": {
-    "price": 14490,
-    "ts": 1795846861926
+    "price": 14290,
+    "ts": 1795939717384
   },
   "mercari:thom krom:m78638647961": {
     "price": 64000,
@@ -9796,9 +9796,9 @@
     "ts": 1774629307997
   },
   "2ndstreet:Professor.E:2347870880294": {
-    "price": 25190,
-    "lastNotifiedPrice": 25190,
-    "ts": 1780304576244
+    "price": 21890,
+    "lastNotifiedPrice": 21890,
+    "ts": 1795939273602
   },
   "2ndstreet:Professor.E:2338770220969": {
     "price": 33990,
@@ -16197,9 +16197,9 @@
     "ts": 1775158823354
   },
   "mercari:taichi murakami:2JHorHLTFWZKYw62A8AyHc": {
-    "price": 44800,
+    "price": 43800,
     "lastNotifiedPrice": 22300,
-    "ts": 1794671709628
+    "ts": 1795938891822
   },
   "mercari:taichi murakami:2JN8en4pFh8W7d5WW6AtCt": {
     "price": 76780,
@@ -20121,8 +20121,9 @@
     "ts": 1794767912471
   },
   "mercari:Bergfabel:m48459723246": {
-    "price": 51000,
-    "ts": 1792904094218
+    "price": 48000,
+    "lastNotifiedPrice": 48000,
+    "ts": 1795937393590
   },
   "mercari:Bergfabel:m77070187533": {
     "price": 18300,
@@ -21209,9 +21210,9 @@
     "ts": 1781422707405
   },
   "mercari:masahiko maruyama:m64212450930": {
-    "price": 22600,
+    "price": 24800,
     "lastNotifiedPrice": 21000,
-    "ts": 1795668905110
+    "ts": 1795936999877
   },
   "mercari:masahiko maruyama:m16321666547": {
     "price": 42000,
@@ -22567,9 +22568,9 @@
     "ts": 1775646393244
   },
   "mercari:COMMUNS:2JLRTiTp2kGzXxNtQcReNP": {
-    "price": 2749,
+    "price": 5057,
     "lastNotifiedPrice": 2685,
-    "ts": 1795500280802
+    "ts": 1795938606487
   },
   "mercari:D.GNAK:m57204860902": {
     "price": 5700,
@@ -22600,9 +22601,9 @@
     "ts": 1774783588775
   },
   "mercari:D.HYGEN:m90006477661": {
-    "price": 35000,
+    "price": 33333,
     "lastNotifiedPrice": 33250,
-    "ts": 1794261680197
+    "ts": 1795940561912
   },
   "mercari:D.HYGEN:m39445744177": {
     "price": 48000,
@@ -24662,9 +24663,9 @@
     "ts": 1776986129775
   },
   "mercari:Andrea Incontri:2JJgnWHKsTLmDrruczFajd": {
-    "price": 4485,
+    "price": 5980,
     "lastNotifiedPrice": 3588,
-    "ts": 1795912411775
+    "ts": 1795939965126
   },
   "mercari:Andrea Incontri:m55310797602": {
     "price": 2299,
@@ -25902,9 +25903,9 @@
     "ts": 1774975492882
   },
   "mercari:art comes first:m44471291668": {
-    "price": 64800,
+    "price": 64500,
     "lastNotifiedPrice": 64800,
-    "ts": 1789303668946
+    "ts": 1795938086509
   },
   "mercari:art comes first:m44341107130": {
     "price": 4500,
@@ -41198,8 +41199,8 @@
     "ts": 1776670982474
   },
   "mercari:DEVOA:m87999157519": {
-    "price": 13700,
-    "ts": 1795847679558
+    "price": 13600,
+    "ts": 1795938076890
   },
   "mercari:DEVOA:m47297889048": {
     "price": 8500,
@@ -41328,8 +41329,9 @@
     "ts": 1775986400160
   },
   "mercari:THAMANYAH:2JHCMwzkEsYr3LrTH7aSPW": {
-    "price": 40600,
-    "ts": 1775986402384
+    "price": 36640,
+    "lastNotifiedPrice": 36640,
+    "ts": 1795940214524
   },
   "mercari:THAMANYAH:m18248710332": {
     "price": 16800,
@@ -45080,9 +45082,9 @@
     "ts": 1776591613966
   },
   "mercari:cerruti:m14022605530": {
-    "price": 44000,
-    "lastNotifiedPrice": 44000,
-    "ts": 1790167161915
+    "price": 41000,
+    "lastNotifiedPrice": 41000,
+    "ts": 1795938121076
   },
   "mercari:cerruti:m22236172693": {
     "price": 1200,
@@ -50070,9 +50072,9 @@
     "ts": 1777391406723
   },
   "mercari:Walter Van Beirendonck:m68428829477": {
-    "price": 18000,
+    "price": 17500,
     "lastNotifiedPrice": 18000,
-    "ts": 1795391055924
+    "ts": 1795940112583
   },
   "mercari:BERNHARD WILLHELM:m47984515849": {
     "price": 42000,
@@ -53016,9 +53018,9 @@
     "ts": 1777861618203
   },
   "mercari:Christopher Raeburn:m15128840049": {
-    "price": 12700,
-    "lastNotifiedPrice": 12900,
-    "ts": 1795105298680
+    "price": 9800,
+    "lastNotifiedPrice": 9800,
+    "ts": 1795936838277
   },
   "mercari:10sei:m24079982790": {
     "price": 8600,
@@ -55531,9 +55533,9 @@
     "ts": 1777966430693
   },
   "mercari:daub:m59084660703": {
-    "price": 4600,
-    "lastNotifiedPrice": 4600,
-    "ts": 1795603839749
+    "price": 3000,
+    "lastNotifiedPrice": 3000,
+    "ts": 1795938554180
   },
   "mercari:daub:m14390435129": {
     "price": 4055,
@@ -68782,8 +68784,8 @@
     "ts": 1779935934474
   },
   "mercari:Parkchoonmoo:2JRoEJDFBeyAV2sDoTpxVF": {
-    "price": 2200,
-    "ts": 1795448621392
+    "price": 2100,
+    "ts": 1795938234209
   },
   "mercari:HALLELUJAH:m31973398016": {
     "price": 444,
@@ -70810,8 +70812,8 @@
     "ts": 1791804241511
   },
   "mercari:carpe diem:m91330855989": {
-    "price": 2000,
-    "ts": 1793454104597
+    "price": 1800,
+    "ts": 1795938346924
   },
   "mercari:ensou:m36342148321": {
     "price": 10000,
@@ -73111,9 +73113,9 @@
     "ts": 1792669668124
   },
   "mercari:Vexed Generation:m52186022227": {
-    "price": 105000,
-    "lastNotifiedPrice": 100000,
-    "ts": 1794861351732
+    "price": 97000,
+    "lastNotifiedPrice": 97000,
+    "ts": 1795940240223
   },
   "mercari:HUSSEIN CHALAYAN:m91811887704": {
     "price": 6000,
@@ -73491,9 +73493,9 @@
     "ts": 1780553392647
   },
   "mercari:denis colomb:m14524820918": {
-    "price": 17533,
+    "price": 17532,
     "lastNotifiedPrice": 16755,
-    "ts": 1795912615766
+    "ts": 1795937461719
   },
   "trefac:cornelian taurus:1027010155574031": {
     "price": 22000,
@@ -77328,8 +77330,8 @@
     "ts": 1781034225148
   },
   "mercari:augusta:m54994396133": {
-    "price": 1200,
-    "ts": 1793689967876
+    "price": 1100,
+    "ts": 1795940118152
   },
   "mercari:Never Enough:m20033435534": {
     "price": 2300,
@@ -84947,9 +84949,9 @@
     "ts": 1782309110895
   },
   "mercari:John Alexander Skelton:m92298948198": {
-    "price": 305000,
-    "lastNotifiedPrice": 305000,
-    "ts": 1795887348048
+    "price": 298000,
+    "lastNotifiedPrice": 298000,
+    "ts": 1795938375537
   },
   "mercari:Evan Kinori:m67941381255": {
     "price": 25000,
@@ -92901,9 +92903,9 @@
     "ts": 1792928855307
   },
   "mercari:John Alexander Skelton:m57452188508": {
-    "price": 219000,
+    "price": 221000,
     "lastNotifiedPrice": 185000,
-    "ts": 1795439274680
+    "ts": 1795938377536
   },
   "mercari:Andrew Driftwood:m68920684793": {
     "price": 43000,
@@ -96159,9 +96161,9 @@
     "ts": 1784212881802
   },
   "mercari:TEN-C:m18550929949": {
-    "price": 35000,
-    "lastNotifiedPrice": 35000,
-    "ts": 1792251451672
+    "price": 32000,
+    "lastNotifiedPrice": 32000,
+    "ts": 1795939009229
   },
   "mercari:cerruti:m81685445198": {
     "price": 1444,
@@ -98828,8 +98830,8 @@
     "ts": 1784707472689
   },
   "mercari:carpe diem:qhoCeYuh2vaZVPMJwL7F9S": {
-    "price": 913,
-    "ts": 1784707484618
+    "price": 1210,
+    "ts": 1795938346924
   },
   "mercari:ensou:m31079118982": {
     "price": 40000,
@@ -100850,9 +100852,9 @@
     "ts": 1795824733059
   },
   "mercari:vandalize:m28802755753": {
-    "price": 11790,
+    "price": 10021,
     "lastNotifiedPrice": 9619,
-    "ts": 1795824730621
+    "ts": 1795937799938
   },
   "mercari:vandalize:m25539239673": {
     "price": 14490,
@@ -100864,8 +100866,8 @@
     "ts": 1793992019227
   },
   "mercari:vandalize:m73780035813": {
-    "price": 650,
-    "ts": 1792776996204
+    "price": 550,
+    "ts": 1795937799938
   },
   "mercari:vandalize:2JTzz5Xu4Cdau3Gt4iurdQ": {
     "price": 2754,
@@ -104663,9 +104665,9 @@
     "ts": 1785682313590
   },
   "mercari:BERNHARD WILLHELM:m60797260968": {
-    "price": 55200,
+    "price": 55100,
     "lastNotifiedPrice": 55500,
-    "ts": 1795847464484
+    "ts": 1795937096685
   },
   "mercari:HALLELUJAH:m57483650867": {
     "price": 1299,
@@ -105108,8 +105110,9 @@
     "ts": 1786167374536
   },
   "mercari:CAPERTICA:m83207963047": {
-    "price": 70000,
-    "ts": 1785771935007
+    "price": 69000,
+    "lastNotifiedPrice": 69000,
+    "ts": 1795940309578
   },
   "mercari:OLMAR and MIRTA:m53434547077": {
     "price": 30200,
@@ -106064,9 +106067,9 @@
     "ts": 1789472742148
   },
   "mercari:CHRISTIAN PEAU:m95132791821": {
-    "price": 15900,
-    "lastNotifiedPrice": 16800,
-    "ts": 1792151478243
+    "price": 14800,
+    "lastNotifiedPrice": 14800,
+    "ts": 1795938437457
   },
   "mercari:augusta:2JUyXHaCqTxadSwrWSAFZE": {
     "price": 6160,
@@ -107520,8 +107523,8 @@
     "ts": 1790252119165
   },
   "mercari:art comes first:m14507303089": {
-    "price": 4900,
-    "ts": 1794678842701
+    "price": 4700,
+    "ts": 1795938084306
   },
   "mercari:Poeme Bohemien:2JV8gLJeX9iLzNGp9ZSvwm": {
     "price": 25647,
@@ -108374,9 +108377,9 @@
     "ts": 1786662666520
   },
   "mercari:carpe diem:m41068795783": {
-    "price": 42000,
-    "lastNotifiedPrice": 42000,
-    "ts": 1793899822249
+    "price": 41000,
+    "lastNotifiedPrice": 41000,
+    "ts": 1795938340449
   },
   "mercari:carpe diem:m13633794724": {
     "price": 19800,
@@ -108880,8 +108883,8 @@
     "ts": 1787673792740
   },
   "mercari:DEVOA:m81592012520": {
-    "price": 9086,
-    "ts": 1795583521775
+    "price": 8868,
+    "ts": 1795938079184
   },
   "mercari:DEVOA:m67304837211": {
     "price": 52000,
@@ -110541,17 +110544,17 @@
     "ts": 1792339053744
   },
   "mercari:Matthew Miller:m26082169044": {
-    "price": 2480,
-    "ts": 1795827727987
+    "price": 2280,
+    "ts": 1795937472411
   },
   "mercari:10sei:m93387522117": {
     "price": 6800,
     "ts": 1786872647449
   },
   "mercari:Paul Harnden:m48139950447": {
-    "price": 280000,
-    "lastNotifiedPrice": 280000,
-    "ts": 1795354064074
+    "price": 270000,
+    "lastNotifiedPrice": 270000,
+    "ts": 1795938979105
   },
   "mercari:KAVAL:m85193430494": {
     "price": 45000,
@@ -111124,9 +111127,9 @@
     "ts": 1787371187908
   },
   "mercari:CASEY CASEY:m71278694378": {
-    "price": 56500,
-    "lastNotifiedPrice": 56500,
-    "ts": 1792341094645
+    "price": 53500,
+    "lastNotifiedPrice": 53500,
+    "ts": 1795937700956
   },
   "mercari:GUIDI:m87744982660": {
     "price": 26001,
@@ -115563,9 +115566,9 @@
     "ts": 1788071104986
   },
   "mercari:ansnam:m17938610544": {
-    "price": 39800,
-    "lastNotifiedPrice": 40000,
-    "ts": 1795351855697
+    "price": 39000,
+    "lastNotifiedPrice": 39000,
+    "ts": 1795937222836
   },
   "mercari:Rigards:m81638969981": {
     "price": 59999,
@@ -115680,9 +115683,9 @@
     "ts": 1790079764478
   },
   "mercari:DAMIR DOMA:m32542655105": {
-    "price": 15850,
+    "price": 14999,
     "lastNotifiedPrice": 15850,
-    "ts": 1794512087112
+    "ts": 1795940192321
   },
   "mercari:DAMIR DOMA:m97493913726": {
     "price": 58000,
@@ -115912,9 +115915,9 @@
     "ts": 1788098648171
   },
   "mercari:carpe diem:m21278923217": {
-    "price": 45000,
-    "lastNotifiedPrice": 45678,
-    "ts": 1795845855240
+    "price": 44444,
+    "lastNotifiedPrice": 44444,
+    "ts": 1795938347097
   },
   "mercari:carpe diem:m21745837537": {
     "price": 24000,
@@ -118006,9 +118009,9 @@
     "ts": 1788542039804
   },
   "mercari:Professor.E:m52634791920": {
-    "price": 30000,
+    "price": 28000,
     "lastNotifiedPrice": 28000,
-    "ts": 1791805229067
+    "ts": 1795939081979
   },
   "mercari:DEVOA:m23712115805": {
     "price": 11500,
@@ -119868,8 +119871,9 @@
     "ts": 1794509943839
   },
   "mercari:CASEY CASEY:m84549880709": {
-    "price": 158000,
-    "ts": 1788869504892
+    "price": 148000,
+    "lastNotifiedPrice": 148000,
+    "ts": 1795937709763
   },
   "2ndstreet:Walter Van Beirendonck:2334682831378": {
     "price": 20790,
@@ -121798,9 +121802,9 @@
     "ts": 1791802850648
   },
   "mercari:CASEY CASEY:m54559557143": {
-    "price": 118000,
-    "lastNotifiedPrice": 118000,
-    "ts": 1795889916182
+    "price": 113000,
+    "lastNotifiedPrice": 113000,
+    "ts": 1795937712742
   },
   "mercari:CASEY CASEY:m17302860563": {
     "price": 32000,
@@ -122720,9 +122724,9 @@
     "ts": 1789452013114
   },
   "mercari:Boris Bidjan:m52128379232": {
-    "price": 48900,
+    "price": 49000,
     "lastNotifiedPrice": 49000,
-    "ts": 1795851957529
+    "ts": 1795940658352
   },
   "mercari:masahiko maruyama:m16672022959": {
     "price": 4800,
@@ -125911,9 +125915,9 @@
     "ts": 1790099134485
   },
   "mercari:BERNHARD WILLHELM:m45857042641": {
-    "price": 47000,
-    "lastNotifiedPrice": 47000,
-    "ts": 1795834766122
+    "price": 46000,
+    "lastNotifiedPrice": 46000,
+    "ts": 1795937094684
   },
   "mercari:BERNHARD WILLHELM:m17600300161": {
     "price": 48000,
@@ -128217,8 +128221,8 @@
     "ts": 1790605042356
   },
   "mercari:golem:m26292389914": {
-    "price": 700,
-    "ts": 1792991299577
+    "price": 600,
+    "ts": 1795938777841
   },
   "mercari:KAVAL:m49045694498": {
     "price": 36000,
@@ -128701,9 +128705,9 @@
     "ts": 1790714067452
   },
   "mercari:Second/Layer:m76079823699": {
-    "price": 42000,
-    "lastNotifiedPrice": 42000,
-    "ts": 1791405661992
+    "price": 38000,
+    "lastNotifiedPrice": 38000,
+    "ts": 1795938511430
   },
   "mercari:nostrasantissima:m18736928386": {
     "price": 14800,
@@ -129304,9 +129308,9 @@
     "ts": 1792456680839
   },
   "mercari:cornelian taurus:m56404881462": {
-    "price": 22200,
-    "lastNotifiedPrice": 22900,
-    "ts": 1795155347039
+    "price": 21900,
+    "lastNotifiedPrice": 21900,
+    "ts": 1795940331728
   },
   "mercari:Bergfabel:m72970420931": {
     "price": 12200,
@@ -130784,9 +130788,9 @@
     "ts": 1791061954679
   },
   "mercari:Walter Van Beirendonck:m42623750714": {
-    "price": 49888,
+    "price": 49777,
     "lastNotifiedPrice": 50111,
-    "ts": 1795888930769
+    "ts": 1795940112583
   },
   "mercari:augusta:2JXej8ULTRaoW6qwBc9Fib": {
     "price": 22480,
@@ -131917,9 +131921,9 @@
     "ts": 1791271551168
   },
   "mercari:Atelier Inscrire:m64660188948": {
-    "price": 72000,
-    "lastNotifiedPrice": 72900,
-    "ts": 1795763818554
+    "price": 71900,
+    "lastNotifiedPrice": 71900,
+    "ts": 1795937593103
   },
   "mercari:C DIEM:2JXmYFdQYCyVtm2VBJLAu9": {
     "price": 53775,
@@ -133417,9 +133421,9 @@
     "ts": 1791654756315
   },
   "mercari:GUIDI:m84445044611": {
-    "price": 156800,
-    "lastNotifiedPrice": 148800,
-    "ts": 1794140739148
+    "price": 134900,
+    "lastNotifiedPrice": 134900,
+    "ts": 1795938285380
   },
   "mercari:GUIDI:m52072341431": {
     "price": 62500,
@@ -133716,9 +133720,9 @@
     "ts": 1791652847389
   },
   "mercari:MD75:m42758984814": {
-    "price": 18999,
-    "lastNotifiedPrice": 18999,
-    "ts": 1795831168632
+    "price": 14999,
+    "lastNotifiedPrice": 14999,
+    "ts": 1795939678735
   },
   "trefac:GUIDI:3050004860336460": {
     "price": 44000,
@@ -134183,9 +134187,9 @@
     "ts": 1791723517876
   },
   "mercari:CHRISTIAN PEAU:m57663645555": {
-    "price": 18000,
-    "lastNotifiedPrice": 18800,
-    "ts": 1795888776287
+    "price": 17500,
+    "lastNotifiedPrice": 17500,
+    "ts": 1795938439603
   },
   "mercari:vandalize:2JXzGLk8cbRCeDNe5KbSjx": {
     "price": 4750,
@@ -135024,9 +135028,9 @@
     "ts": 1791877690766
   },
   "mercari:Walter Van Beirendonck:m19035729207": {
-    "price": 105000,
-    "lastNotifiedPrice": 105000,
-    "ts": 1795714279182
+    "price": 104000,
+    "lastNotifiedPrice": 104000,
+    "ts": 1795940110583
   },
   "mercari:OLMAR and MIRTA:m32620368329": {
     "price": 59000,
@@ -135691,9 +135695,9 @@
     "ts": 1792000164283
   },
   "mercari:final home:m61717047302": {
-    "price": 29999,
-    "lastNotifiedPrice": 29999,
-    "ts": 1794328614392
+    "price": 20000,
+    "lastNotifiedPrice": 20000,
+    "ts": 1795936894117
   },
   "mercari:final home:m74066969938": {
     "price": 38000,
@@ -135847,9 +135851,9 @@
     "ts": 1792085297425
   },
   "mercari:Nemeth:m30300260865": {
-    "price": 51500,
+    "price": 51400,
     "lastNotifiedPrice": 52000,
-    "ts": 1795854743835
+    "ts": 1795939426863
   },
   "mercari:CASEY CASEY:m63455372142": {
     "price": 9800,
@@ -136440,9 +136444,9 @@
     "ts": 1792170067290
   },
   "mercari:BONEVILLE:m39922478028": {
-    "price": 45800,
-    "lastNotifiedPrice": 45800,
-    "ts": 1795572770695
+    "price": 44000,
+    "lastNotifiedPrice": 44000,
+    "ts": 1795937234662
   },
   "mercari:GUIDI:m59208263269": {
     "price": 110000,
@@ -136888,8 +136892,8 @@
     "ts": 1792540447427
   },
   "mercari:Walter Van Beirendonck:2JYGPt6QMYANNpFTT9zBzj": {
-    "price": 11991,
-    "ts": 1795547302854
+    "price": 11441,
+    "ts": 1795940108087
   },
   "mercari:n/07:m75405310114": {
     "price": 400,
@@ -137124,9 +137128,9 @@
     "ts": 1793167231439
   },
   "mercari:DEVOA:m10316620559": {
-    "price": 74500,
+    "price": 74400,
     "lastNotifiedPrice": 75100,
-    "ts": 1795847679558
+    "ts": 1795938079185
   },
   "mercari:DEVOA:m73823706783": {
     "price": 78000,
@@ -137274,9 +137278,9 @@
     "ts": 1792321778543
   },
   "mercari:Walter Van Beirendonck:m37890170566": {
-    "price": 34000,
+    "price": 33500,
     "lastNotifiedPrice": 34000,
-    "ts": 1795547312213
+    "ts": 1795940112583
   },
   "mercari:Boris Bidjan:m53536271024": {
     "price": 34000,
@@ -138128,8 +138132,8 @@
     "ts": 1792487134156
   },
   "mercari:cerruti:m30699698784": {
-    "price": 2280,
-    "ts": 1795847329559
+    "price": 2250,
+    "ts": 1795938134187
   },
   "mercari:cerruti:m54339095399": {
     "price": 4200,
@@ -139137,8 +139141,8 @@
     "ts": 1795844951952
   },
   "mercari:final home:m71788278658": {
-    "price": 13087,
-    "ts": 1795596191613
+    "price": 12433,
+    "ts": 1795936893967
   },
   "mercari:ISABEL BENENATO:2JNiPC8sb2HiE7sZFwjAea": {
     "price": 26980,
@@ -139289,9 +139293,9 @@
     "ts": 1792762924411
   },
   "mercari:Altieri:m56530215910": {
-    "price": 228000,
-    "lastNotifiedPrice": 228000,
-    "ts": 1795187523507
+    "price": 220000,
+    "lastNotifiedPrice": 220000,
+    "ts": 1795937559523
   },
   "mercari:manamis:m87253756872": {
     "price": 55555,
@@ -139392,9 +139396,9 @@
     "ts": 1794725932083
   },
   "mercari:m.a+:m56530215910": {
-    "price": 228000,
-    "lastNotifiedPrice": 228000,
-    "ts": 1795191064219
+    "price": 220000,
+    "lastNotifiedPrice": 220000,
+    "ts": 1795936905910
   },
   "mercari:LABEL UNDER CONSTRUCTION:m13277216168": {
     "price": 10900,
@@ -139936,8 +139940,8 @@
     "ts": 1793451909141
   },
   "mercari:cerruti:m28997317269": {
-    "price": 769,
-    "ts": 1795717422536
+    "price": 669,
+    "ts": 1795938134187
   },
   "mercari:cerruti:m67320527122": {
     "price": 1700,
@@ -140078,8 +140082,8 @@
     "ts": 1794058598990
   },
   "mercari:HUSSEIN CHALAYAN:m20651344547": {
-    "price": 11700,
-    "ts": 1795453747525
+    "price": 11600,
+    "ts": 1795938368002
   },
   "trefac:final home:3089000959164831": {
     "price": 8800,
@@ -140294,8 +140298,9 @@
     "ts": 1795381340553
   },
   "trefac:TEN-C:3003008984300405": {
-    "price": 66000,
-    "ts": 1792991292543
+    "price": 63800,
+    "lastNotifiedPrice": 63800,
+    "ts": 1795937975728
   },
   "mercari:carpe diem:2JYUKSakDf9NTQzz4NPC5Q": {
     "price": 3794,
@@ -140306,8 +140311,8 @@
     "ts": 1792991383202
   },
   "mercari:augusta:m23748958330": {
-    "price": 1720,
-    "ts": 1795505581465
+    "price": 1540,
+    "ts": 1795940118152
   },
   "mercari:final home:m30126766069": {
     "price": 6898,
@@ -140523,9 +140528,9 @@
     "ts": 1793022715788
   },
   "mercari:TEN-C:m60664103456": {
-    "price": 13800,
-    "lastNotifiedPrice": 13800,
-    "ts": 1793546359965
+    "price": 8900,
+    "lastNotifiedPrice": 8900,
+    "ts": 1795939004880
   },
   "mercari:forme d'expression:m51747209155": {
     "price": 13999,
@@ -142493,8 +142498,8 @@
     "ts": 1793391603281
   },
   "mercari:carpe diem:m89428828752": {
-    "price": 2300,
-    "ts": 1794593424467
+    "price": 2000,
+    "ts": 1795938346924
   },
   "mercari:carpe diem:2JYrqsdQxLSzDJpCWM26P6": {
     "price": 13480,
@@ -143544,9 +143549,9 @@
     "ts": 1793625986596
   },
   "mercari:John Alexander Skelton:m72025955762": {
-    "price": 90000,
+    "price": 80000,
     "lastNotifiedPrice": 68000,
-    "ts": 1795887352318
+    "ts": 1795938377536
   },
   "mercari:John Alexander Skelton:m44041671173": {
     "price": 135000,
@@ -143630,8 +143635,8 @@
     "ts": 1793656818069
   },
   "mercari:unravel project:m51468939528": {
-    "price": 9790,
-    "ts": 1795828169744
+    "price": 9690,
+    "ts": 1795940070506
   },
   "mercari:kyoji maruyama:m37136401168": {
     "price": 23000,
@@ -144008,9 +144013,9 @@
     "ts": 1795852885098
   },
   "mercari:cornelian taurus:m79155707612": {
-    "price": 40000,
+    "price": 48000,
     "lastNotifiedPrice": 40000,
-    "ts": 1795714167356
+    "ts": 1795940333730
   },
   "mercari:Nemeth:m90676972159": {
     "price": 59800,
@@ -144144,9 +144149,9 @@
     "ts": 1793908248840
   },
   "mercari:incarnation:m66998904752": {
-    "price": 15800,
-    "lastNotifiedPrice": 15800,
-    "ts": 1795653412049
+    "price": 8200,
+    "lastNotifiedPrice": 8200,
+    "ts": 1795939773330
   },
   "mercari:incarnation:m53962240064": {
     "price": 42000,
@@ -144271,9 +144276,9 @@
     "ts": 1794475361616
   },
   "mercari:DAMIR DOMA:m83778652027": {
-    "price": 66000,
-    "lastNotifiedPrice": 66000,
-    "ts": 1795832277872
+    "price": 63000,
+    "lastNotifiedPrice": 63000,
+    "ts": 1795940190321
   },
   "mercari:cerruti:m73688276622": {
     "price": 18001,
@@ -144349,8 +144354,8 @@
     "ts": 1793773564984
   },
   "mercari:CLOAK:m34308510951": {
-    "price": 7200,
-    "ts": 1795546843816
+    "price": 6800,
+    "ts": 1795938622668
   },
   "mercari:cerruti:2JZ67DPYBSLf3aHL2gjWdM": {
     "price": 6868,
@@ -144361,8 +144366,8 @@
     "ts": 1793773769607
   },
   "mercari:cerruti:m16598077883": {
-    "price": 7900,
-    "ts": 1795106447610
+    "price": 7100,
+    "ts": 1795938129747
   },
   "mercari:CHRISTIAN PEAU:m25791127087": {
     "price": 7500,
@@ -144650,9 +144655,9 @@
     "ts": 1795726444704
   },
   "mercari:Nemeth:m36410576685": {
-    "price": 31500,
+    "price": 31000,
     "lastNotifiedPrice": 30500,
-    "ts": 1795888666623
+    "ts": 1795939426863
   },
   "2ndstreet:Christopher Raeburn:2343692490710": {
     "price": 11990,
@@ -144754,8 +144759,8 @@
     "ts": 1793862216186
   },
   "mercari:cerruti:m26531557193": {
-    "price": 3400,
-    "ts": 1793862218385
+    "price": 2700,
+    "ts": 1795938134187
   },
   "mercari:cerruti:m11366834804": {
     "price": 1000,
@@ -145778,9 +145783,9 @@
     "ts": 1794059294647
   },
   "mercari:Poeme Bohemien:m87272869496": {
-    "price": 5000,
+    "price": 5100,
     "lastNotifiedPrice": 5000,
-    "ts": 1795847163041
+    "ts": 1795938680145
   },
   "mercari:Poeme Bohemien:2JZEEfCnuYKXqE744a4ngf": {
     "price": 10110,
@@ -146224,9 +146229,9 @@
     "ts": 1795887354951
   },
   "mercari:CLOAK:m27971077007": {
-    "price": 16000,
-    "lastNotifiedPrice": 16000,
-    "ts": 1795852721192
+    "price": 15000,
+    "lastNotifiedPrice": 15000,
+    "ts": 1795938620666
   },
   "mercari:CLOAK:m16850325916": {
     "price": 11111,
@@ -146234,8 +146239,8 @@
     "ts": 1795635860213
   },
   "mercari:CLOAK:m14329690415": {
-    "price": 6680,
-    "ts": 1795498942226
+    "price": 6280,
+    "ts": 1795938622668
   },
   "mercari:Never Enough:m67895466825": {
     "price": 2599,
@@ -146359,9 +146364,9 @@
     "ts": 1795674585084
   },
   "mercari:BONEVILLE:m46460467479": {
-    "price": 65000,
-    "lastNotifiedPrice": 65000,
-    "ts": 1795727277274
+    "price": 63000,
+    "lastNotifiedPrice": 63000,
+    "ts": 1795937232430
   },
   "mercari:CAPERTICA:m56588469217": {
     "price": 39800,
@@ -146940,9 +146945,9 @@
     "ts": 1794261450588
   },
   "mercari:vandalize:m85787565000": {
-    "price": 8000,
-    "lastNotifiedPrice": 8000,
-    "ts": 1795888398221
+    "price": 7000,
+    "lastNotifiedPrice": 7000,
+    "ts": 1795937797937
   },
   "mercari:vandalize:m85535056678": {
     "price": 5000,
@@ -147564,9 +147569,9 @@
     "ts": 1794385621669
   },
   "mercari:Paul Harnden:m99775288446": {
-    "price": 195000,
-    "lastNotifiedPrice": 195500,
-    "ts": 1795909932570
+    "price": 192500,
+    "lastNotifiedPrice": 192500,
+    "ts": 1795938983467
   },
   "mercari:ELENA DAWSON:2JZQTd3mL7dgqtWTfATjgw": {
     "price": 95100,
@@ -147636,9 +147641,9 @@
     "ts": 1794408331605
   },
   "mercari:Paul Harnden:m87624375271": {
-    "price": 400000,
-    "lastNotifiedPrice": 400000,
-    "ts": 1795640605673
+    "price": 390000,
+    "lastNotifiedPrice": 390000,
+    "ts": 1795938985641
   },
   "mercari:Paul Harnden:m37190690236": {
     "price": 199999,
@@ -148683,9 +148688,9 @@
     "ts": 1794760809604
   },
   "mercari:VINCENT JALBERT:m61758335926": {
-    "price": 105000,
+    "price": 125000,
     "lastNotifiedPrice": 105000,
-    "ts": 1795610123186
+    "ts": 1795937526279
   },
   "mercari:BERNHARD WILLHELM:m32476102329": {
     "price": 95000,
@@ -148813,9 +148818,9 @@
     "ts": 1794598036170
   },
   "mercari:CASEY CASEY:m14877802424": {
-    "price": 42000,
-    "lastNotifiedPrice": 41500,
-    "ts": 1795819031846
+    "price": 40000,
+    "lastNotifiedPrice": 40000,
+    "ts": 1795937717323
   },
   "mercari:CASEY CASEY:m43121348440": {
     "price": 30500,
@@ -148924,8 +148929,8 @@
     "ts": 1795213167606
   },
   "mercari:final home:m81222098707": {
-    "price": 23600,
-    "ts": 1795665384043
+    "price": 23300,
+    "ts": 1795936900624
   },
   "mercari:kyoji maruyama:m52588326229": {
     "price": 13980,
@@ -149580,8 +149585,9 @@
     "ts": 1794760784605
   },
   "mercari:GUIDI:m32818638699": {
-    "price": 80000,
-    "ts": 1794760793477
+    "price": 76000,
+    "lastNotifiedPrice": 76000,
+    "ts": 1795938289775
   },
   "mercari:GUIDI:m14589354708": {
     "price": 142800,
@@ -150116,9 +150122,9 @@
     "ts": 1794859469855
   },
   "mercari:manamis:m32482545443": {
-    "price": 70000,
-    "lastNotifiedPrice": 70000,
-    "ts": 1795723660228
+    "price": 65000,
+    "lastNotifiedPrice": 65000,
+    "ts": 1795940091447
   },
   "mercari:incarnation:2JZdqbU4MkMiWVDeTX5A7P": {
     "price": 22170,
@@ -150746,9 +150752,9 @@
     "ts": 1794951517406
   },
   "mercari:m.a+:m12951135770": {
-    "price": 133000,
+    "price": 135000,
     "lastNotifiedPrice": 133000,
-    "ts": 1795324839651
+    "ts": 1795936907911
   },
   "mercari:CHRISTIAN PEAU:2JZhWnXtFZeTohxoBFTCHS": {
     "price": 6600,
@@ -151467,8 +151473,8 @@
     "ts": 1795021539512
   },
   "mercari:DAMIR DOMA:m21503792557": {
-    "price": 6504,
-    "ts": 1795847479157
+    "price": 6178,
+    "ts": 1795940192321
   },
   "mercari:DAMIR DOMA:2JZiQBxrRkk3X9FPazVGcL": {
     "price": 28737,
@@ -151731,9 +151737,9 @@
     "ts": 1795102010494
   },
   "mercari:masahiko maruyama:m27488590490": {
-    "price": 7500,
-    "lastNotifiedPrice": 8000,
-    "ts": 1795852521627
+    "price": 7000,
+    "lastNotifiedPrice": 7000,
+    "ts": 1795936997877
   },
   "mercari:masahiko maruyama:2JZmEHGouS6Qrv5eWuhJEL": {
     "price": 9900,
@@ -151907,8 +151913,8 @@
     "ts": 1795665764997
   },
   "mercari:cerruti:m15867063323": {
-    "price": 2280,
-    "ts": 1795847322791
+    "price": 2180,
+    "ts": 1795938134187
   },
   "mercari:cerruti:m29676642356": {
     "price": 1650,
@@ -152157,8 +152163,9 @@
     "ts": 1795260912814
   },
   "mercari:incarnation:m43274285690": {
-    "price": 98000,
-    "ts": 1795194429021
+    "price": 92000,
+    "lastNotifiedPrice": 92000,
+    "ts": 1795939771057
   },
   "mercari:incarnation:m45407110305": {
     "price": 33000,
@@ -152300,14 +152307,14 @@
     "ts": 1795245083237
   },
   "mercari:CASEY CASEY:m12860783600": {
-    "price": 128000,
-    "lastNotifiedPrice": 124500,
-    "ts": 1795910166066
+    "price": 123500,
+    "lastNotifiedPrice": 123500,
+    "ts": 1795937714977
   },
   "mercari:CASEY CASEY:m10819791715": {
-    "price": 31800,
-    "lastNotifiedPrice": 32000,
-    "ts": 1795846321437
+    "price": 30000,
+    "lastNotifiedPrice": 30000,
+    "ts": 1795937707597
   },
   "mercari:CASEY CASEY:m61568823021": {
     "price": 26800,
@@ -152364,9 +152371,9 @@
     "ts": 1795259646355
   },
   "mercari:Carol Christian Poell:m60463981671": {
-    "price": 151000,
+    "price": 150800,
     "lastNotifiedPrice": 151000,
-    "ts": 1795852223746
+    "ts": 1795939482533
   },
   "mercari:augusta:m46493825537": {
     "price": 2800,
@@ -152377,9 +152384,9 @@
     "ts": 1795260677152
   },
   "mercari:HUSSEIN CHALAYAN:m72734662993": {
-    "price": 19000,
+    "price": 18050,
     "lastNotifiedPrice": 19000,
-    "ts": 1795610088077
+    "ts": 1795938368001
   },
   "mercari:CHRISTIAN PEAU:2JZqobXcybpR9bSqbN9Cr8": {
     "price": 23000,
@@ -152490,8 +152497,8 @@
     "ts": 1795828175212
   },
   "mercari:cerruti:m83199815655": {
-    "price": 2950,
-    "ts": 1795404633409
+    "price": 2850,
+    "ts": 1795938129747
   },
   "mercari:cerruti:m95882839779": {
     "price": 26000,
@@ -152553,14 +152560,14 @@
     "ts": 1795290858688
   },
   "mercari:GUIDI:m84463444452": {
-    "price": 45000,
-    "lastNotifiedPrice": 45000,
-    "ts": 1795351009751
+    "price": 40000,
+    "lastNotifiedPrice": 40000,
+    "ts": 1795938278816
   },
   "mercari:GUIDI:m13701423749": {
-    "price": 58000,
-    "lastNotifiedPrice": 58000,
-    "ts": 1795351007562
+    "price": 50000,
+    "lastNotifiedPrice": 50000,
+    "ts": 1795938280996
   },
   "mercari:Bergfabel:m19009443743": {
     "price": 30000,
@@ -152588,8 +152595,8 @@
     "ts": 1795299763615
   },
   "mercari:Nemeth:m26849667473": {
-    "price": 12100,
-    "ts": 1795832750043
+    "price": 12000,
+    "ts": 1795939426863
   },
   "mercari:Nemeth:m78578989895": {
     "price": 13000,
@@ -153116,9 +153123,9 @@
     "ts": 1795439304845
   },
   "mercari:Paul Harnden:2JZwC7HkDVrxbVxLncAvr8": {
-    "price": 175000,
-    "lastNotifiedPrice": 175000,
-    "ts": 1795832788744
+    "price": 125000,
+    "lastNotifiedPrice": 125000,
+    "ts": 1795938974748
   },
   "mercari:CLOAK:m86741315460": {
     "price": 6450,
@@ -153130,9 +153137,9 @@
     "ts": 1795827182133
   },
   "mercari:individual sentiments:m13754793635": {
-    "price": 14444,
+    "price": 13333,
     "lastNotifiedPrice": 12222,
-    "ts": 1795712864563
+    "ts": 1795938841485
   },
   "mercari:kyoji maruyama:m99298931068": {
     "price": 42000,
@@ -153153,9 +153160,9 @@
     "ts": 1795445104005
   },
   "mercari:Evan Kinori:m80029517091": {
-    "price": 88000,
-    "lastNotifiedPrice": 88000,
-    "ts": 1795909971316
+    "price": 85000,
+    "lastNotifiedPrice": 85000,
+    "ts": 1795940322050
   },
   "mercari:OLMAR and MIRTA:m39801786024": {
     "price": 59800,
@@ -153186,9 +153193,9 @@
     "ts": 1795447303270
   },
   "mercari:final home:m22833248365": {
-    "price": 13900,
+    "price": 13500,
     "lastNotifiedPrice": 13900,
-    "ts": 1795817999341
+    "ts": 1795936900624
   },
   "mercari:final home:m82680620532": {
     "price": 13800,
@@ -153538,8 +153545,8 @@
     "ts": 1795615488912
   },
   "mercari:Daniele Basta:m37352372614": {
-    "price": 4000,
-    "ts": 1795909171950
+    "price": 4100,
+    "ts": 1795937148622
   },
   "mercari:kyoji maruyama:2JZzQuMPVJUbjyd3Ciwgo7": {
     "price": 29040,
@@ -153606,9 +153613,9 @@
     "ts": 1795537273150
   },
   "mercari:cerruti:m79353831200": {
-    "price": 7500,
+    "price": 6800,
     "lastNotifiedPrice": 7500,
-    "ts": 1795835031765
+    "ts": 1795938134187
   },
   "mercari:cerruti:m12263158019": {
     "price": 36800,
@@ -153910,19 +153917,19 @@
     "ts": 1795603082857
   },
   "mercari:Professor.E:m21076763924": {
-    "price": 25000,
+    "price": 24800,
     "lastNotifiedPrice": 25000,
-    "ts": 1795912263637
+    "ts": 1795939081979
   },
   "mercari:Professor.E:m84172738308": {
-    "price": 52000,
+    "price": 51800,
     "lastNotifiedPrice": 52000,
-    "ts": 1795844848304
+    "ts": 1795939081979
   },
   "mercari:Professor.E:m74334021073": {
-    "price": 58000,
+    "price": 57800,
     "lastNotifiedPrice": 58000,
-    "ts": 1795717177729
+    "ts": 1795939081979
   },
   "mercari:Nemeth:m94063213370": {
     "price": 50000,
@@ -154051,13 +154058,13 @@
     "ts": 1795644629367
   },
   "mercari:ISABEL BENENATO:m86861277465": {
-    "price": 39800,
-    "ts": 1795644637011
+    "price": 49800,
+    "ts": 1795937735008
   },
   "mercari:Bergfabel:m59091523503": {
-    "price": 76000,
-    "lastNotifiedPrice": 76000,
-    "ts": 1795889685943
+    "price": 74000,
+    "lastNotifiedPrice": 74000,
+    "ts": 1795937397953
   },
   "mercari:Second/Layer:m69985582603": {
     "price": 43000,
@@ -154117,8 +154124,9 @@
     "ts": 1795666226331
   },
   "mercari:TEN-C:m13182617312": {
-    "price": 45000,
-    "ts": 1795668567826
+    "price": 42000,
+    "lastNotifiedPrice": 42000,
+    "ts": 1795939011372
   },
   "mercari:TEN-C:m43250294485": {
     "price": 65000,
@@ -154133,9 +154141,9 @@
     "ts": 1795670010988
   },
   "mercari:GUIDI:m96117199674": {
-    "price": 158000,
+    "price": 160000,
     "lastNotifiedPrice": 158000,
-    "ts": 1795828609477
+    "ts": 1795938278656
   },
   "mercari:vandalize:m21232017790": {
     "price": 10800,
@@ -154166,16 +154174,16 @@
     "ts": 1795673426668
   },
   "mercari:HUSSEIN CHALAYAN:m67549516388": {
-    "price": 4100,
-    "ts": 1795890831024
+    "price": 3990,
+    "ts": 1795938368002
   },
   "trefac:final home:1024007524641028": {
     "price": 27500,
     "ts": 1795674120129
   },
   "mercari:augusta:m23994309635": {
-    "price": 3000,
-    "ts": 1795675393577
+    "price": 2800,
+    "ts": 1795940118152
   },
   "mercari:A1923:2Ja5nh83gKXgutLNytb4oX": {
     "price": 7720,
@@ -154242,9 +154250,9 @@
     "ts": 1795684847422
   },
   "mercari:joe chia:m17557144400": {
-    "price": 9800,
+    "price": 9000,
     "lastNotifiedPrice": 9800,
-    "ts": 1795887433408
+    "ts": 1795940022104
   },
   "mercari:GUIDI:m56517300395": {
     "price": 199999,
@@ -154516,19 +154524,19 @@
     "ts": 1795728606863
   },
   "mercari:final home:m61520121310": {
-    "price": 21000,
-    "lastNotifiedPrice": 21000,
-    "ts": 1795887807645
-  },
-  "mercari:final home:m82204512418": {
-    "price": 31500,
-    "lastNotifiedPrice": 31500,
-    "ts": 1795887809803
-  },
-  "mercari:final home:m82128357540": {
     "price": 18500,
     "lastNotifiedPrice": 18500,
-    "ts": 1795887792598
+    "ts": 1795936887266
+  },
+  "mercari:final home:m82204512418": {
+    "price": 26000,
+    "lastNotifiedPrice": 26000,
+    "ts": 1795936896422
+  },
+  "mercari:final home:m82128357540": {
+    "price": 13500,
+    "lastNotifiedPrice": 13500,
+    "ts": 1795936898623
   },
   "mercari:final home:m65889730718": {
     "price": 33000,
@@ -154672,8 +154680,9 @@
     "ts": 1795762687700
   },
   "mercari:DEVOA:m22697280886": {
-    "price": 120000,
-    "ts": 1795814950802
+    "price": 115000,
+    "lastNotifiedPrice": 115000,
+    "ts": 1795938077184
   },
   "mercari:Leon Louis:m14328070710": {
     "price": 21000,
@@ -154735,8 +154744,9 @@
     "ts": 1795824844356
   },
   "mercari:kyoji maruyama:m44054214268": {
-    "price": 24800,
-    "ts": 1795825234361
+    "price": 19800,
+    "lastNotifiedPrice": 19800,
+    "ts": 1795938525234
   },
   "mercari:kyoji maruyama:m50139172159": {
     "price": 9800,
@@ -154885,8 +154895,9 @@
     "ts": 1795888947655
   },
   "mercari:Evan Kinori:m44449762519": {
-    "price": 85000,
-    "ts": 1795830362102
+    "price": 78000,
+    "lastNotifiedPrice": 78000,
+    "ts": 1795940324209
   },
   "mercari:m.a+:m19916032375": {
     "price": 45000,
@@ -154933,12 +154944,12 @@
     "ts": 1795832722987
   },
   "mercari:Injiri:m21149318228": {
-    "price": 25900,
-    "ts": 1795832725209
+    "price": 25800,
+    "ts": 1795939191166
   },
   "mercari:Injiri:m60390508332": {
-    "price": 8900,
-    "ts": 1795832727405
+    "price": 8800,
+    "ts": 1795939191166
   },
   "mercari:Nemeth:2JaAPpwYJGYHj6p6NayPv6": {
     "price": 18800,
@@ -155116,14 +155127,14 @@
     "ts": 1795844785763
   },
   "mercari:Professor.E:m72888017111": {
-    "price": 8000,
+    "price": 7800,
     "lastNotifiedPrice": 8000,
-    "ts": 1795912256656
+    "ts": 1795939077548
   },
   "mercari:Professor.E:m36091434998": {
-    "price": 35000,
-    "lastNotifiedPrice": 35000,
-    "ts": 1795912258899
+    "price": 32800,
+    "lastNotifiedPrice": 32800,
+    "ts": 1795939077806
   },
   "mercari:10sei:m10007472086": {
     "price": 48000,
@@ -155469,8 +155480,8 @@
     "ts": 1795846909199
   },
   "mercari:HUSSEIN CHALAYAN:m25610429119": {
-    "price": 60000,
-    "ts": 1795846916751
+    "price": 70000,
+    "ts": 1795938368002
   },
   "mercari:HUSSEIN CHALAYAN:m79186093418": {
     "price": 5000,
@@ -155722,8 +155733,8 @@
     "ts": 1795848080434
   },
   "mercari:GUIDI:m16481954783": {
-    "price": 25999,
-    "ts": 1795848087100
+    "price": 25899,
+    "ts": 1795938298636
   },
   "2ndstreet:YUTA MATSUOKA:2333898436766": {
     "price": 21890,
@@ -155766,9 +155777,9 @@
     "ts": 1795851967126
   },
   "mercari:DEVOA:m10770490778": {
-    "price": 40000,
+    "price": 45000,
     "lastNotifiedPrice": 40000,
-    "ts": 1795911296634
+    "ts": 1795938076890
   },
   "mercari:CAPERTICA:m91630975256": {
     "price": 12900,
@@ -155803,8 +155814,9 @@
     "ts": 1795854072024
   },
   "mercari:cerruti:m87837009241": {
-    "price": 8800,
-    "ts": 1795854076394
+    "price": 7800,
+    "lastNotifiedPrice": 7800,
+    "ts": 1795938132187
   },
   "mercari:final home:m66663311183": {
     "price": 39800,
@@ -155828,8 +155840,8 @@
     "ts": 1795887087602
   },
   "mercari:cerruti:m60576087654": {
-    "price": 4500,
-    "ts": 1795887091865
+    "price": 4300,
+    "ts": 1795938134187
   },
   "mercari:DEVOA:m62605554224": {
     "price": 17900,
@@ -155848,8 +155860,9 @@
     "ts": 1795887620008
   },
   "mercari:lumen et umbra:m45396783616": {
-    "price": 38000,
-    "ts": 1795887669684
+    "price": 33000,
+    "lastNotifiedPrice": 33000,
+    "ts": 1795938811723
   },
   "mercari:thom krom:2JaCQuXkra8VksnEMmQQNa": {
     "price": 32000,
@@ -155912,22 +155925,23 @@
     "ts": 1795888338405
   },
   "mercari:GUIDI:m60179828517": {
-    "price": 205000,
-    "lastNotifiedPrice": 205000,
-    "ts": 1795911165703
+    "price": 189000,
+    "lastNotifiedPrice": 189000,
+    "ts": 1795938294223
   },
   "mercari:GUIDI:m22060937822": {
-    "price": 270000,
-    "ts": 1795888342791
+    "price": 250000,
+    "lastNotifiedPrice": 250000,
+    "ts": 1795938276655
   },
   "mercari:GUIDI:m30644512586": {
     "price": 23900,
     "ts": 1795888349548
   },
   "mercari:GUIDI:m16073338486": {
-    "price": 190000,
-    "lastNotifiedPrice": 190000,
-    "ts": 1795911170176
+    "price": 160000,
+    "lastNotifiedPrice": 160000,
+    "ts": 1795938296636
   },
   "mercari:GUIDI:m28124293237": {
     "price": 5000,
@@ -155950,8 +155964,8 @@
     "ts": 1795888365120
   },
   "mercari:GUIDI:m28468329097": {
-    "price": 10500,
-    "ts": 1795911172177
+    "price": 13500,
+    "ts": 1795938298636
   },
   "mercari:GUIDI:m86849240945": {
     "price": 65100,
@@ -155962,8 +155976,9 @@
     "ts": 1795888380281
   },
   "mercari:GUIDI:m15594993041": {
-    "price": 150000,
-    "ts": 1795888384896
+    "price": 135000,
+    "lastNotifiedPrice": 135000,
+    "ts": 1795938287559
   },
   "mercari:Nemeth:m49125836410": {
     "price": 9000,
@@ -156038,8 +156053,8 @@
     "ts": 1795889608732
   },
   "mercari:carpe diem:m22381540216": {
-    "price": 3800,
-    "ts": 1795889676425
+    "price": 7800,
+    "ts": 1795938346924
   },
   "mercari:carpe diem:m79101077906": {
     "price": 555,
@@ -156094,9 +156109,9 @@
     "ts": 1795890238880
   },
   "mercari:Professor.E:m50118106329": {
-    "price": 32000,
-    "lastNotifiedPrice": 32000,
-    "ts": 1795912261403
+    "price": 27800,
+    "lastNotifiedPrice": 27800,
+    "ts": 1795939079978
   },
   "2ndstreet:cerruti:2346432398284": {
     "price": 8690,
@@ -156111,8 +156126,9 @@
     "ts": 1795890465149
   },
   "mercari:Schonberger:m31013798779": {
-    "price": 35000,
-    "ts": 1795890495532
+    "price": 25000,
+    "lastNotifiedPrice": 25000,
+    "ts": 1795936859017
   },
   "mercari:denis colomb:m79374992959": {
     "price": 138600,
@@ -156273,5 +156289,245 @@
   "mercari:Nemeth:m57838925973": {
     "price": 45000,
     "ts": 1795911906130
+  },
+  "mercari:Christopher Raeburn:m61532834180": {
+    "price": 8800,
+    "ts": 1795936835997
+  },
+  "mercari:final home:m68030903299": {
+    "price": 19999,
+    "ts": 1795936889487
+  },
+  "mercari:final home:m60982869159": {
+    "price": 10000,
+    "ts": 1795936891966
+  },
+  "mercari:masahiko maruyama:m49329692995": {
+    "price": 12800,
+    "ts": 1795936995715
+  },
+  "mercari:BERNHARD WILLHELM:m92081263012": {
+    "price": 19000,
+    "ts": 1795937092502
+  },
+  "mercari:ansnam:m21537537232": {
+    "price": 21800,
+    "ts": 1795937216269
+  },
+  "mercari:ansnam:m60504378701": {
+    "price": 21800,
+    "ts": 1795937218432
+  },
+  "mercari:ansnam:m38923345563": {
+    "price": 30000,
+    "ts": 1795937220672
+  },
+  "mercari:BONEVILLE:m17925376528": {
+    "price": 180000,
+    "ts": 1795937230109
+  },
+  "2ndstreet:C DIEM:2219860631264": {
+    "price": 54890,
+    "ts": 1795937345233
+  },
+  "2ndstreet:C DIEM:2219860631288": {
+    "price": 38390,
+    "ts": 1795937347509
+  },
+  "mercari:Bergfabel:m48155924860": {
+    "price": 38000,
+    "ts": 1795937395754
+  },
+  "mercari:christophe lemaire:m17580520380": {
+    "price": 7000,
+    "ts": 1795937516949
+  },
+  "mercari:christophe lemaire:m15669221377": {
+    "price": 9000,
+    "ts": 1795937519180
+  },
+  "mercari:CHEREVICHKIOTVICHKI:m27385041943": {
+    "price": 90000,
+    "ts": 1795937617246
+  },
+  "mercari:CASEY CASEY:m16657048515": {
+    "price": 15555,
+    "ts": 1795937703137
+  },
+  "mercari:CASEY CASEY:m97989921330": {
+    "price": 28500,
+    "ts": 1795937705303
+  },
+  "mercari:A Tentative Atelier:m61457096959": {
+    "price": 70000,
+    "ts": 1795937752189
+  },
+  "mercari:Rigards:2JaDGiRBZDsRVsRu2ZoxTn": {
+    "price": 123585,
+    "ts": 1795937835857
+  },
+  "mercari:DEVOA:m77290804669": {
+    "price": 180000,
+    "ts": 1795938070428
+  },
+  "mercari:DEVOA:m85729244614": {
+    "price": 80000,
+    "ts": 1795938072628
+  },
+  "mercari:DEVOA:m77483716100": {
+    "price": 110000,
+    "ts": 1795938074889
+  },
+  "mercari:art comes first:m86009197770": {
+    "price": 12000,
+    "ts": 1795938084507
+  },
+  "mercari:cerruti:m13334391194": {
+    "price": 3500,
+    "ts": 1795938123225
+  },
+  "mercari:cerruti:m32542730305": {
+    "price": 1280,
+    "ts": 1795938125528
+  },
+  "mercari:cerruti:2JaDifQDAEgJvy2tMpGTcR": {
+    "price": 4940,
+    "ts": 1795938127747
+  },
+  "mercari:cerruti:m27176638561": {
+    "price": 10000,
+    "ts": 1795938129993
+  },
+  "mercari:GUIDI:m17191453609": {
+    "price": 230000,
+    "ts": 1795938270047
+  },
+  "mercari:GUIDI:m94042349534": {
+    "price": 14000,
+    "ts": 1795938272214
+  },
+  "mercari:GUIDI:m66993261831": {
+    "price": 130000,
+    "ts": 1795938274481
+  },
+  "mercari:GUIDI:m38595476961": {
+    "price": 250000,
+    "ts": 1795938283211
+  },
+  "mercari:GUIDI:m55989092980": {
+    "price": 7200,
+    "ts": 1795938292016
+  },
+  "2ndstreet:n/07:2338976780250": {
+    "price": 21890,
+    "ts": 1795938319365
+  },
+  "mercari:carpe diem:m30707455472": {
+    "price": 8000,
+    "ts": 1795938337314
+  },
+  "mercari:carpe diem:m47389031717": {
+    "price": 33000,
+    "ts": 1795938342708
+  },
+  "mercari:carpe diem:m99978204745": {
+    "price": 700,
+    "ts": 1795938344925
+  },
+  "mercari:HUSSEIN CHALAYAN:m73154519730": {
+    "price": 3800,
+    "ts": 1795938365999
+  },
+  "mercari:John Alexander Skelton:m44529012018": {
+    "price": 75000,
+    "ts": 1795938373315
+  },
+  "mercari:mixed up:m39368961256": {
+    "price": 1200,
+    "ts": 1795938391322
+  },
+  "mercari:CHRISTIAN PEAU:m14324645984": {
+    "price": 9800,
+    "ts": 1795938432551
+  },
+  "mercari:CHRISTIAN PEAU:m96411598625": {
+    "price": 8900,
+    "ts": 1795938435262
+  },
+  "mercari:Second/Layer:m71302428245": {
+    "price": 38000,
+    "ts": 1795938513618
+  },
+  "mercari:golem:m69955948507": {
+    "price": 148000,
+    "ts": 1795938778176
+  },
+  "mercari:individual sentiments:m29530091368": {
+    "price": 13000,
+    "ts": 1795938839483
+  },
+  "mercari:Paul Harnden:2JaDp3ijWtzuHmc43rNykf": {
+    "price": 276100,
+    "ts": 1795938976914
+  },
+  "mercari:Paul Harnden:2JaDcmTJSqsAqL8gVZsRpm": {
+    "price": 40390,
+    "ts": 1795938981273
+  },
+  "mercari:TEN-C:m91540954635": {
+    "price": 40000,
+    "ts": 1795939002700
+  },
+  "mercari:TEN-C:m41774891376": {
+    "price": 59800,
+    "ts": 1795939007040
+  },
+  "mercari:Nemeth:m80717271685": {
+    "price": 10000,
+    "ts": 1795939416053
+  },
+  "mercari:Nemeth:m77771845739": {
+    "price": 18000,
+    "ts": 1795939418211
+  },
+  "mercari:Nemeth:m27762475184": {
+    "price": 29000,
+    "ts": 1795939420428
+  },
+  "mercari:Nemeth:m72732010715": {
+    "price": 19000,
+    "ts": 1795939422651
+  },
+  "mercari:Nemeth:m11368604553": {
+    "price": 25000,
+    "ts": 1795939424862
+  },
+  "mercari:w&lt:m81743799365": {
+    "price": 27000,
+    "ts": 1795939536776
+  },
+  "mercari:w&lt:m51426715107": {
+    "price": 77000,
+    "ts": 1795939538986
+  },
+  "mercari:incarnation:m30431968883": {
+    "price": 780,
+    "ts": 1795939768905
+  },
+  "2ndstreet:Nemeth:2347601308660": {
+    "price": 60390,
+    "ts": 1795939819015
+  },
+  "mercari:Walter Van Beirendonck:m73669403422": {
+    "price": 45000,
+    "ts": 1795940108336
+  },
+  "mercari:Det Blev Sent:2JaDowwnJxVtTomKSptb83": {
+    "price": 54800,
+    "ts": 1795940554482
+  },
+  "mercari:Boris Bidjan:m37935615374": {
+    "price": 169000,
+    "ts": 1795940656350
   }
 }
